@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ذهب مصر</string>
+    <string name="nav_prices">الأسعار</string>
+    <string name="nav_bullion">السبائك</string>
+    <string name="nav_calculator">الحاسبة</string>
+    <string name="nav_alerts">التنبيهات</string>
+    <string name="notification_channel_id">gold_market_alerts</string>
+    <string name="notification_channel_name">تنبيهات سوق الذهب</string>
+    <string name="notification_channel_desc">إشعارات فورية عند تغير أسعار الذهب في مصر بنسبة مئوية محددة صعوداً أو هبوطاً أو عند الوصول لسعر مستهدف</string>
+    <string name="live_indicator">مباشر</string>
+    <string name="refresh_desc">تحديث الأسعار الآن</string>
+    <string name="currency_egp">ج.م</string>
+    <string name="currency_usd">$</string>
+    <string name="unit_gram">جم</string>
+    <string name="karat_24">عيار 24</string>
+    <string name="karat_21">عيار 21</string>
+    <string name="karat_18">عيار 18</string>
+    <string name="gold_pound">الجنيه الذهب</string>
+    <string name="bullion_bars">سبائك الذهب</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ذهب مصر",
+  "description": "تطبيق لحظي لمتابعة أسعار الذهب في مصر عيار 21 و24 والسبائك مع حاسبة المصنعية والضريبة والتنبيهات الفورية عند تحركات السوق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
